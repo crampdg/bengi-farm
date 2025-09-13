@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Helpful if you ever add client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
